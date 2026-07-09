@@ -1,0 +1,26 @@
+
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,Helvetica,sans-serif;background:#0f172a;color:white;line-height:1.6}
+header{display:flex;justify-content:space-between;align-items:center;background:#020617;padding:18px 7%;position:sticky;top:0;z-index:5}
+nav a{color:white;text-decoration:none;margin-left:18px;font-weight:bold}
+.logo{color:#38bdf8;font-size:25px;font-weight:bold}
+section{padding:55px 7%}
+.hero{min-height:75vh;background:linear-gradient(135deg,#020617,#1e3a8a,#0f172a);display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center}
+.hero h1{font-size:48px;line-height:1.1;margin-bottom:18px}.hero p{font-size:18px;color:#cbd5e1}
+.btn{background:#22c55e;color:white;border:none;border-radius:10px;padding:12px 18px;font-weight:bold;text-decoration:none;display:inline-block;margin:6px;cursor:pointer}
+.btn:hover{background:#16a34a}.blue{background:#38bdf8;color:#020617}
+.card,.panel,.sidebar,.lesson{background:#1e293b;border:1px solid #334155;border-radius:16px;padding:22px}
+.price{font-size:42px;color:#22c55e;font-weight:bold}.small{font-size:13px;color:#cbd5e1}
+.forms{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:20px}
+input,select,textarea{width:100%;background:#020617;color:white;border:1px solid #334155;border-radius:10px;padding:12px;margin:8px 0}
+textarea{min-height:90px}
+.toolbar{display:flex;gap:12px;max-width:700px}
+.layout{display:grid;grid-template-columns:340px 1fr;gap:22px}.sidebar{max-height:680px;overflow:auto}
+.course,.lessonBtn{display:block;width:100%;text-align:left;background:#0f172a;color:white;border:1px solid #334155;border-radius:10px;padding:11px;margin:7px 0;cursor:pointer}
+.course:hover,.lessonBtn:hover{border-color:#38bdf8;color:#38bdf8}
+.badge{display:inline-block;border:1px solid #334155;background:#020617;color:#cbd5e1;border-radius:999px;padding:4px 9px;margin:4px;font-size:13px}
+pre{background:#020617;border:1px solid #334155;border-radius:12px;padding:15px;overflow:auto;margin:12px 0}
+.user{display:flex;justify-content:space-between;gap:12px;align-items:center;background:#1e293b;border:1px solid #334155;border-radius:12px;padding:14px;margin:10px 0}
+.videoBox{background:#020617;border:1px solid #334155;border-radius:12px;padding:16px;margin:12px 0}
+footer{text-align:center;background:#020617;color:#94a3b8;padding:25px}
+@media(max-width:900px){header{flex-direction:column;gap:10px}.hero,.layout{grid-template-columns:1fr}.hero h1{font-size:36px}.toolbar{flex-direction:column}}

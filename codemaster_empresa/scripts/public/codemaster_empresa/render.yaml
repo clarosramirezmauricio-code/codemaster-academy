@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: codemaster-academy
+    env: node
+    buildCommand: npm install && npm run db:setup
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: JWT_SECRET
+        generateValue: true
+      - key: CLIP_PAYMENT_LINK
+        value: https://pago.clip.mx/v3/d17cd4bf-fc49-42a9-83f9-1410e5e480c6
+      - key: ADMIN_EMAIL
+        value: admin@codemaster.com
+      - key: ADMIN_PASSWORD
+        value: 123456
+      - key: DATABASE_URL
+        fromDatabase:
+          name: codemaster-db
+          property: connectionString
+databases:
+  - name: codemaster-db
+    databaseName: codemaster
+    user: codemaster

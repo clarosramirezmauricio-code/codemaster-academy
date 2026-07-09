@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CodeMaster Academy</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <div class="logo">CodeMaster Academy</div>
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#registro">Registro</a>
+    <a href="#aula">Aula</a>
+    <a href="#admin">Admin</a>
+  </nav>
+</header>
+
+<section id="inicio" class="hero">
+  <div>
+    <h1>Tu plataforma profesional para aprender programación</h1>
+    <p>Acceso anual, cursos, videos, PDFs, progreso, certificados, panel de administrador y pago con Clip.</p>
+    <a href="#registro" class="btn">Crear cuenta</a>
+    <a id="payTop" class="btn blue" target="_blank">Pagar $1,500 con Clip</a>
+  </div>
+  <div class="panel">
+    <h2>Plan anual</h2>
+    <p class="price">$1,500 MXN</p>
+    <p>Acceso por 12 meses a todos los cursos.</p>
+    <p id="sessionBox">No has iniciado sesión.</p>
+  </div>
+</section>
+
+<section id="registro">
+  <h2>Registro e inicio de sesión</h2>
+  <div class="forms">
+    <div class="card">
+      <h3>Crear cuenta</h3>
+      <input id="rName" placeholder="Nombre completo">
+      <input id="rEmail" placeholder="Correo">
+      <input id="rPass" type="password" placeholder="Contraseña">
+      <button class="btn" onclick="register()">Registrarme</button>
+      <p id="rMsg"></p>
+    </div>
+
+    <div class="card">
+      <h3>Iniciar sesión</h3>
+      <input id="lEmail" placeholder="Correo">
+      <input id="lPass" type="password" placeholder="Contraseña">
+      <button class="btn" onclick="login()">Entrar</button>
+      <p class="small">Admin inicial: admin@codemaster.com / 123456</p>
+      <p id="lMsg"></p>
+    </div>
+  </div>
+</section>
+
+<section id="aula">
+  <h2>Aula de cursos</h2>
+  <p id="aulaMsg">Inicia sesión y activa tu suscripción para ver los cursos.</p>
+  <div class="toolbar">
+    <input id="search" placeholder="Buscar curso..." oninput="renderCourses()">
+    <select id="area" onchange="renderCourses()"><option value="">Todas las áreas</option></select>
+  </div>
+  <div class="layout">
+    <aside class="sidebar" id="courses"></aside>
+    <main class="lesson" id="lesson"></main>
+  </div>
+</section>
+
+<section id="admin">
+  <h2>Panel de administrador</h2>
+  <p>Activa alumnos, sube cursos y agrega lecciones.</p>
+  <div class="forms">
+    <div class="card">
+      <h3>Alumnos</h3>
+      <button class="btn" onclick="loadUsers()">Cargar usuarios</button>
+      <div id="users"></div>
+    </div>
+    <div class="card">
+      <h3>Crear curso</h3>
+      <input id="newTitle" placeholder="Título del curso">
+      <input id="newArea" placeholder="Área">
+      <select id="newLevel"><option>Básico</option><option>Intermedio</option><option>Avanzado</option></select>
+      <input id="newDesc" placeholder="Descripción">
+      <button class="btn" onclick="createCourse()">Crear curso</button>
+      <p id="courseMsg"></p>
+    </div>
+    <div class="card">
+      <h3>Agregar lección</h3>
+      <input id="lessonCourseId" placeholder="ID del curso">
+      <input id="lessonTitle" placeholder="Título">
+      <textarea id="lessonContent" placeholder="Contenido"></textarea>
+      <textarea id="lessonExample" placeholder="Ejemplo de código"></textarea>
+      <textarea id="lessonExercise" placeholder="Ejercicio"></textarea>
+      <button class="btn" onclick="createLesson()">Agregar lección</button>
+      <p id="lessonMsg"></p>
+    </div>
+  </div>
+</section>
+
+<footer>© 2026 CodeMaster Academy</footer>
+<script src="/app.js"></script>
+</body>
+</html>
